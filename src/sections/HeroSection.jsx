@@ -52,7 +52,7 @@ export default function HeroSection() {
       <div className="absolute inset-0 w-full h-full">
         <img 
           ref={imageRef}
-          src="https://t4.ftcdn.net/jpg/03/56/31/17/360_F_356311787_4j9CXZfn1F4Vp2mWRLkHzkLwOf8ofSsZ.jpg" 
+          src="https://img.magnific.com/premium-photo/celebrate-indias-independence-day-august-15-with-tribute-th-e-indian-gate-adorned-with_881299-80266.jpg?semt=ais_test_b&w=740&q=80" 
           alt="Historical India texture" 
           className="w-full h-full object-cover scale-110 blur-sm opacity-60 sepia-[0.3]"
         />
