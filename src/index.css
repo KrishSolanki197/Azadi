@@ -1,0 +1,57 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    @apply bg-charcoal text-ivory font-sans antialiased;
+    overflow-x: hidden;
+  }
+  
+  h1, h2, h3, h4, h5, h6 {
+    @apply font-serif font-normal;
+  }
+}
+
+@layer utilities {
+  .text-hero {
+    font-size: clamp(4rem, 12vw, 12rem);
+    line-height: 0.9;
+  }
+  
+  .text-section {
+    font-size: clamp(3rem, 7vw, 8rem);
+    line-height: 1;
+  }
+  
+  .text-supporting {
+    font-size: clamp(2rem, 4vw, 4rem);
+    line-height: 1.1;
+  }
+  
+  .text-metadata {
+    @apply text-[11px] md:text-[13px] uppercase tracking-widest;
+  }
+
+  .film-grain {
+    position: fixed;
+    inset: 0;
+    pointer-events: none;
+    opacity: 0.04;
+    mix-blend-mode: soft-light;
+    z-index: 50;
+    /* Basic noise generation - will be updated if needed or replaced with image */
+    background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='noiseFilter'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.65' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23noiseFilter)'/%3E%3C/svg%3E");
+  }
+
+  .typewriter-effect {
+    overflow: hidden; /* Ensures the content is not revealed until the animation */
+    white-space: normal;
+    animation: typing 3s steps(40, end);
+  }
+  
+  @keyframes typing {
+    from { clip-path: inset(0 100% 0 0); }
+    to { clip-path: inset(0 0 0 0); }
+  }
+}
