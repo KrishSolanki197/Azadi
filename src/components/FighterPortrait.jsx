@@ -42,11 +42,10 @@ export default function FighterPortrait({ fighter, onClick }) {
   return (
     <div 
       ref={containerRef}
-      className="relative shrink-0 w-[80vw] md:w-[25vw] h-[60vh] md:h-[70vh] cursor-pointer group"
+      className="relative shrink-0 w-[80vw] md:w-[25vw] h-[60vh] md:h-[70vh] group"
       onMouseMove={handleMouseMove}
       onMouseEnter={() => setIsHovered(true)}
       onMouseLeave={handleMouseLeave}
-      onClick={() => onClick(fighter)}
       style={{ perspective: '1000px' }}
     >
       <div 
@@ -57,7 +56,7 @@ export default function FighterPortrait({ fighter, onClick }) {
         <img loading="lazy" decoding="async" 
           src={fighter.image} 
           alt={fighter.name}
-          className={`w-full h-full object-cover object-top transition-all duration-700 ease-out ${isHovered ? 'sepia-0 filter-none opacity-90' : 'sepia mix-blend-multiply opacity-60'}`}
+          className="w-full h-full object-cover object-top transition-all duration-700 ease-out"
         />
         {/* Paper texture overlay */}
         <div className="absolute inset-0 bg-[url('https://www.transparenttextures.com/patterns/aged-paper.png')] opacity-40 mix-blend-overlay pointer-events-none"></div>
