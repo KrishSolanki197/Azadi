@@ -52,7 +52,7 @@ export default function HeroSection() {
       <div className="absolute inset-0 w-full h-full">
         <img 
           ref={imageRef}
-          src="https://images.unsplash.com/photo-1548013146-72479768bada?q=80&w=2076&auto=format&fit=crop" 
+          src="https://t4.ftcdn.net/jpg/03/56/31/17/360_F_356311787_4j9CXZfn1F4Vp2mWRLkHzkLwOf8ofSsZ.jpg" 
           alt="Historical India texture" 
           className="w-full h-full object-cover scale-110 blur-sm opacity-60 sepia-[0.3]"
         />
