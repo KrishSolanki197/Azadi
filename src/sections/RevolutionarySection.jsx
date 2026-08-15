@@ -62,7 +62,7 @@ export default function RevolutionarySection() {
 
         {/* Bhagat Singh Photo */}
         <div className="rev-paper w-[250px] md:w-[300px] bg-[#E8DDC9] p-3 pb-12 transform -rotate-6 shadow-2xl relative">
-          <img src="https://images.indianexpress.com/2022/03/Bhagat-Singh-3.jpg" alt="Bhagat Singh" className="w-full h-auto grayscale contrast-125 mix-blend-multiply" />
+          <img loading="lazy" decoding="async" src="https://images.indianexpress.com/2022/03/Bhagat-Singh-3.jpg" alt="Bhagat Singh" className="w-full h-auto grayscale contrast-125 mix-blend-multiply" />
           <p className="absolute bottom-4 left-0 w-full text-center font-script text-2xl text-charcoal/80">Shaheed Bhagat Singh</p>
         </div>
 

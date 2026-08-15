@@ -50,7 +50,7 @@ export default function HeroSection() {
     <section ref={containerRef} className="relative h-screen w-full overflow-hidden bg-nearBlack flex items-center justify-center">
       {/* Background Image Layer */}
       <div className="absolute inset-0 w-full h-full">
-        <img 
+        <img fetchpriority="high" decoding="async" 
           ref={imageRef}
           src="https://images.unsplash.com/photo-1548013146-72479768bada?q=80&w=2076&auto=format&fit=crop" 
           alt="Historical India texture" 

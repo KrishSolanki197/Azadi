@@ -54,7 +54,7 @@ export default function FighterPortrait({ fighter, onClick }) {
         className="w-full h-full relative border border-white/10 overflow-hidden bg-nearBlack"
         style={{ transformStyle: 'preserve-3d' }}
       >
-        <img 
+        <img loading="lazy" decoding="async" 
           src={fighter.image} 
           alt={fighter.name}
           className={`w-full h-full object-cover object-top transition-all duration-700 ease-out ${isHovered ? 'sepia-0 filter-none opacity-90' : 'sepia mix-blend-multiply opacity-60'}`}

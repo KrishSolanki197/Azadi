@@ -37,7 +37,7 @@ export default function Independence1947() {
       
       {/* Dynamic Background */}
       <div className="absolute inset-0 z-0">
-        <img 
+        <img loading="lazy" decoding="async" 
           src="/15 aug 1947.png" 
           alt="15 August 1947" 
           className="w-full h-full object-cover" 

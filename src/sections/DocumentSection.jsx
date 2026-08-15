@@ -44,7 +44,7 @@ export default function DocumentSection() {
           className="archive-doc relative w-full max-w-3xl h-[60vh] md:h-[80vh] bg-white cursor-pointer group shadow-2xl transition-transform duration-700 hover:scale-[1.02]"
         >
           {/* Placeholder for actual archival document image */}
-          <img 
+          <img loading="lazy" decoding="async" 
             src="https://bpscexamprep.com/media/2024/01/Constitution_of_India-1-1024x683.webp" 
             alt="Historical Document"
             className="w-full h-full object-cover sepia-[0.4] mix-blend-multiply" 
@@ -66,7 +66,7 @@ export default function DocumentSection() {
           </button>
           
           <div className="relative w-full h-full max-w-6xl max-h-screen flex items-center justify-center overflow-auto cursor-zoom-in">
-             <img 
+             <img loading="lazy" decoding="async" 
               src="https://bpscexamprep.com/media/2024/01/Constitution_of_India-1-1024x683.webp" 
               alt="Historical Document Full"
               className="w-auto h-auto max-w-full md:max-w-none md:w-full object-contain" 

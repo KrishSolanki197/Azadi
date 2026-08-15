@@ -56,7 +56,7 @@ export default function FighterProfile({ fighter, onClose }) {
         
         {/* Left: Image */}
         <div className="w-full md:w-5/12 h-[50vh] md:h-[80vh] relative border border-white/10 shrink-0">
-          <img 
+          <img loading="lazy" decoding="async" 
             ref={imgRef}
             src={fighter.image} 
             alt={fighter.name}

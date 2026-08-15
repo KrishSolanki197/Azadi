@@ -88,7 +88,7 @@ export default function ConstitutionFacts() {
         </h3>
         <div className="w-full max-w-4xl mx-auto flex flex-col md:flex-row gap-12 items-center">
           <div className="w-full md:w-1/2">
-            <img src="https://images.unsplash.com/photo-1585829365295-ab7cd400c167?q=80&w=1470&auto=format&fit=crop" alt="Stacks of paper" className="w-full aspect-[4/3] object-cover grayscale opacity-80 mix-blend-multiply" />
+            <img loading="lazy" decoding="async" src="https://images.unsplash.com/photo-1585829365295-ab7cd400c167?q=80&w=1470&auto=format&fit=crop" alt="Stacks of paper" className="w-full aspect-[4/3] object-cover grayscale opacity-80 mix-blend-multiply" />
           </div>
           <div className="w-full md:w-1/2 text-left space-y-6">
             <p className="fact-para text-xl leading-relaxed">
@@ -109,9 +109,9 @@ export default function ConstitutionFacts() {
         
         {/* Parallax Portraits */}
         <div className="relative w-full max-w-5xl h-[60vh] flex justify-center items-center">
-          <img src="https://upload.wikimedia.org/wikipedia/commons/c/c3/Dr._Bhimrao_Ambedkar.jpg" alt="Dr. BR Ambedkar" className="parallax-portrait absolute left-0 md:left-12 w-48 md:w-64 grayscale mix-blend-multiply opacity-80 z-20" />
-          <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQy0CsqJsF5NeUV6GKFZaJq7cS-PtZSxYLFCWE_ocmhRw&s=10" alt="B N Rau" className="parallax-portrait absolute right-0 md:right-12 w-48 md:w-64 grayscale mix-blend-multiply opacity-80 z-10" />
-          <img src="https://upload.wikimedia.org/wikipedia/commons/4/45/Indian_Constituent_Assembly.JPG?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original" alt="Assembly members" className="parallax-portrait absolute top-1/2 w-64 md:w-96 grayscale mix-blend-multiply opacity-60 z-0" />
+          <img loading="lazy" decoding="async" src="https://upload.wikimedia.org/wikipedia/commons/c/c3/Dr._Bhimrao_Ambedkar.jpg" alt="Dr. BR Ambedkar" className="parallax-portrait absolute left-0 md:left-12 w-48 md:w-64 grayscale mix-blend-multiply opacity-80 z-20" />
+          <img loading="lazy" decoding="async" src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQy0CsqJsF5NeUV6GKFZaJq7cS-PtZSxYLFCWE_ocmhRw&s=10" alt="B N Rau" className="parallax-portrait absolute right-0 md:right-12 w-48 md:w-64 grayscale mix-blend-multiply opacity-80 z-10" />
+          <img loading="lazy" decoding="async" src="https://upload.wikimedia.org/wikipedia/commons/4/45/Indian_Constituent_Assembly.JPG?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original" alt="Assembly members" className="parallax-portrait absolute top-1/2 w-64 md:w-96 grayscale mix-blend-multiply opacity-60 z-0" />
         </div>
 
         <div className="w-full max-w-3xl mx-auto text-center mt-24 z-10 space-y-6">
@@ -131,7 +131,7 @@ export default function ConstitutionFacts() {
         </h3>
         <div className="w-full max-w-5xl mx-auto flex flex-col md:flex-row gap-16 items-center">
           <div className="w-full md:w-1/2 flex flex-col items-center">
-            <img src="/prem-behari.jpg" alt="Calligraphy pen" className="w-48 aspect-square object-cover rounded-full mix-blend-multiply grayscale mb-8" />
+            <img loading="lazy" decoding="async" src="/prem-behari.jpg" alt="Calligraphy pen" className="w-48 aspect-square object-cover rounded-full mix-blend-multiply grayscale mb-8" />
             <div className="handwriting-text font-script text-4xl text-[#2b2b2b]/80 leading-relaxed text-center">
               Prem Behari Narain Raizada
             </div>
@@ -165,7 +165,7 @@ export default function ConstitutionFacts() {
             </p>
           </div>
           <div className="flex justify-center items-center">
-            <img src="https://images.squarespace-cdn.com/content/v1/61a76dee225b8d381c48c4f4/992587e5-e564-496c-b546-ddcf50084abb/Nandalal+Bose.jpg" alt="Nandalal Bose" className="w-64 opacity-80 mix-blend-multiply sepia rounded-full object-cover aspect-square" />
+            <img loading="lazy" decoding="async" src="https://images.squarespace-cdn.com/content/v1/61a76dee225b8d381c48c4f4/992587e5-e564-496c-b546-ddcf50084abb/Nandalal+Bose.jpg" alt="Nandalal Bose" className="w-64 opacity-80 mix-blend-multiply sepia rounded-full object-cover aspect-square" />
           </div>
         </div>
       </section>
@@ -178,7 +178,7 @@ export default function ConstitutionFacts() {
         <div className="w-full max-w-5xl mx-auto space-y-24">
           
           <div className="flex flex-col md:flex-row gap-12 items-center">
-            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTwRdlizX86u750tMlBa_Q9Lhcd8cnxPDAqpX1iD7nIRDP6neaD1IoNe1P1&s=10" alt="Indus Bull" className="w-64 grayscale mix-blend-multiply opacity-80" />
+            <img loading="lazy" decoding="async" src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTwRdlizX86u750tMlBa_Q9Lhcd8cnxPDAqpX1iD7nIRDP6neaD1IoNe1P1&s=10" alt="Indus Bull" className="w-64 grayscale mix-blend-multiply opacity-80" />
             <p className="fact-para text-xl leading-relaxed md:w-2/3">
               The original document starts with the popular Indus Valley seal-mark, the humped bull. 
               The Directive Principles begin with Lord Krishna and Arjuna, while other parts feature Lord Buddha's Enlightenment, Emperor Akbar's court, and Chhatrapati Shivaji Maharaj.
@@ -186,7 +186,7 @@ export default function ConstitutionFacts() {
           </div>
           
           <div className="flex flex-col md:flex-row-reverse gap-12 items-center">
-            <img src="https://getbengal.com/wp-content/uploads/2022/04/Constitution_Nandalal_2022.jpg" alt="Diverse India" className="w-64 aspect-square object-cover grayscale mix-blend-multiply opacity-80" />
+            <img loading="lazy" decoding="async" src="https://getbengal.com/wp-content/uploads/2022/04/Constitution_Nandalal_2022.jpg" alt="Diverse India" className="w-64 aspect-square object-cover grayscale mix-blend-multiply opacity-80" />
             <p className="fact-para text-xl leading-relaxed md:w-2/3">
               It borrows cherished features from the Constitutions of France, the US, Germany, and others, adapting them to the Indian context—embodying true design thinking and a principle of accommodation.
             </p>
@@ -213,7 +213,7 @@ export default function ConstitutionFacts() {
       {/* Fact 7: Preserved & treasured */}
       <section className="min-h-screen py-24 px-6 md:px-24 flex flex-col md:flex-row items-center justify-center gap-16">
         <div className="w-full md:w-1/2">
-          <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQv-dmaZ6uhV3NMhKdTxgOswQA85y4JgyOHXB-KcrwePEFIlaX6bveqGzs&s=10" alt="Vault" className="w-full aspect-[4/3] object-cover grayscale mix-blend-multiply opacity-90" />
+          <img loading="lazy" decoding="async" src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQv-dmaZ6uhV3NMhKdTxgOswQA85y4JgyOHXB-KcrwePEFIlaX6bveqGzs&s=10" alt="Vault" className="w-full aspect-[4/3] object-cover grayscale mix-blend-multiply opacity-90" />
         </div>
         <div className="w-full md:w-1/2 space-y-6">
           <h3 className="fact-title text-5xl md:text-6xl font-serif mb-8">

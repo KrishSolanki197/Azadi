@@ -39,7 +39,7 @@ export default function ConstitutionSection() {
         <div className="const-doc relative w-full max-w-lg aspect-[3/4] bg-white shadow-2xl p-8 md:p-12 border-4 border-double border-archivalBrown/30 flex flex-col items-center">
           <div className="absolute inset-0 opacity-20 bg-[url('https://www.legalbites.in/wp-content/uploads/2018/06/constitutional-history-of-india.jpg')] pointer-events-none bg-cover bg-center"></div>
           
-          <img 
+          <img loading="lazy" decoding="async" 
             src="/constitution-cover.jpg" 
             alt="Constitution Cover"
             className="w-32 md:w-48 mb-8 opacity-80 mix-blend-multiply"
